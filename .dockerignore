@@ -1,0 +1,16 @@
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+tests
+data
+*.db
+*.log
+.env
+.env.*
+.git
+*.html
+*_files
+README.md
+ТЗ-*.md

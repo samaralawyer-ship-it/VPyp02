@@ -1,0 +1,16 @@
+services:
+  api:
+    build: .
+    image: triage-api:1.0
+    container_name: triage-api
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DB_PATH: /app/data/triage.db
+    ports:
+      - "8091:8000"
+    volumes:
+      - triage-data:/app/data
+
+volumes:
+  triage-data:

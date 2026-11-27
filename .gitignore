@@ -1,0 +1,28 @@
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Данные
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Логи
+*.log
+
+# Страница урока
+*.html
+*_files/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+pytest-of-*/
+
+# Прочее
+.DS_Store
