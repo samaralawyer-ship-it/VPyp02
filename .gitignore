@@ -15,6 +15,7 @@ data/
 # Страница урока
 *.html
 *_files/
+ПЛАН-СКРИНШОТОВ-VPyp02.md
 
 # Python
 __pycache__/
